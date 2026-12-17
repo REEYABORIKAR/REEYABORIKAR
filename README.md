@@ -1,15 +1,18 @@
-# 👋 Hi, I'm Reeya Borikar
+<div align="center">
 
-### AI/ML Engineer | Generative AI Developer | Python Developer
+# 👋 Hello, I'm Reeya Borikar
 
-\<img src="imagebanner.png" alt="Reeya Borikar Banner" width="100%"/>
+### AI & ML Engineer | Generative AI Developer | Full-Stack Developer | DevOps Learner
 
+<img src="imagebanner.png" alt="Reeya Borikar Banner" width="100%"/>
 
+![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&color=9D4EDD&center=true&vCenter=true&width=700&lines=Artificial+Intelligence+%26+Machine+Learning;Generative+AI+Developer;Python+%7C+LangChain+%7C+LangGraph;Full+Stack+Developer;Docker+%7C+Kubernetes+%7C+Jenkins;Always+Learning+Something+New)
+
+</div>
 
 ---
 
-## 🚀 About Me
-
+🚀 About Me
 - 🎓 B.Tech Graduate from Yeshwantrao Chavan College of Engineering (YCCE), Nagpur.
 - 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI.
 - 💼 Generative AI Intern at Tata Consultancy Services (TCS).
@@ -17,16 +20,10 @@
 - 🐍 Passionate about Python development and building AI-powered applications.
 - 🌐 Interested in backend development, full-stack applications, and automation.
 - 📚 Continuously learning and exploring new AI technologies.
+My goal: Build practical, reliable AI applications that solve real-world problems.
 
-**My goal:** Build practical, reliable AI applications that solve real-world problems.
-
----
-
-## 🌐 Connect With Me
-
-\<p align="center"> \<a href="[https://www.linkedin.com/in/reeyaborikar](https://www.linkedin.com/in/reeyaborikar)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/REEYABORIKAR](https://github.com/REEYABORIKAR)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a> \</p>
-
----
+🌐 Connect With Me
+<p align="center"> <a href="https://www.linkedin.com/in/reeyaborikar"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="https://github.com/REEYABORIKAR"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </a> </p>
 
 ## 💻 Technical Skills
 
@@ -94,66 +91,43 @@
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 **Currently Exploring:** Advanced Agentic AI, Multi-Agent Systems, Docker, Kubernetes, Jenkins, Terraform, AWS and CI/CD Pipelines.
-
-## 🚀 Featured Projects
-
-### 📄 DocuTalkAI | AI Document Assistant
-
+🚀 Featured Projects
+📄 DocuTalkAI | AI Document Assistant
 - Built a conversational document assistant using Retrieval-Augmented Generation (RAG).
 - Enables users to ask questions about uploaded documents.
 - Integrated LangChain, FAISS, and LLM APIs.
 - Focused on retrieving relevant document context to generate useful answers.
-
-**Technologies:** Python, LangChain, FAISS, RAG, Gemini API.
-
-### 🤖 Refyne | Requirement Engineering Assistant
-
+Technologies: Python, LangChain, FAISS, RAG, Gemini API.
+🤖 Refyne | Requirement Engineering Assistant
 - Developing an AI-powered requirement engineering assistant.
 - Uses multiple specialized agents for requirement-related workflows.
 - Supports generation of BRD, SRS, RTM, and User Stories.
 - Includes validation workflows with human review and approval.
-
-**Technologies:** Python, FastAPI, React, LangGraph, Groq, ChromaDB.
-
-### 🏥 Hospital Staff Automation
-
+Technologies: Python, FastAPI, React, LangGraph, Groq, ChromaDB.
+🏥 Hospital Staff Automation
 - Developing an AI-assisted hospital staff management and task automation system.
 - Includes employee attendance and shift management.
 - Supports skill-aware task assignment and workload management.
 - Includes task tracking, workflow approvals, and administrative monitoring.
-
-**Technologies:** Python, React, FastAPI, AI Agents, Database Integration.
-
-### 💼 Imperial Money | HRMS & CRM
-
+Technologies: Python, React, FastAPI, AI Agents, Database Integration.
+💼 Imperial Money | HRMS & CRM
 - Working on an integrated Human Resource Management and Customer Relationship Management platform.
 - Employee attendance, leave, and workforce management.
 - CRM features for leads, clients, quotations, and follow-ups.
 - Employee workflows and administrative management.
+Technologies: React, TypeScript, Node.js, Express, SQL Server.
 
-**Technologies:** React, TypeScript, Node.js, Express, SQL Server.
-
----
-
-## 💼 Experience
-
-**Generative AI Intern | Tata Consultancy Services (TCS)**
-
+💼 Experience
+Generative AI Intern | Tata Consultancy Services (TCS)
 - Working on Generative AI concepts and applications.
 - Exploring LLM-based solutions and AI-powered workflows.
 - Applying Python and modern AI frameworks to practical projects.
 
----
-
-## 📜 Certifications & Learning
-
+📜 Certifications & Learning
 - Generative AI Internship – TCS.
 - Other certifications and courses will be added as completed.
 
----
-
-## 📚 Currently Exploring
-
+📚 Currently Exploring
 - Agentic AI and Multi-Agent Systems
 - Advanced LangGraph Workflows
 - Docker and Containerization
@@ -162,44 +136,38 @@
 - Terraform
 - AWS Cloud Fundamentals
 
----
+📊 GitHub Statistics
+<div align="center">
 
-## 📊 GitHub Statistics
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=REEYABORIKAR&show_icons=true&theme=tokyonight&hide_border=true"/>
 
-\<div align="center">
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=REEYABORIKAR&layout=compact&theme=tokyonight&hide_border=true"/>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api?username=REEYABORIKAR&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=REEYABORIKAR\&show_icons=true\&theme=tokyonight\&hide_border=true)"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=REEYABORIKAR&theme=tokyonight&hide_border=true"/>
 
-\<img height="170" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=REEYABORIKAR&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=REEYABORIKAR\&layout=compact\&theme=tokyonight\&hide_border=true)"/>
+</div>
 
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=REEYABORIKAR&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=REEYABORIKAR\&theme=tokyonight\&hide_border=true)"/>
-
-\</div>
-
----
-
-## 🏆 GitHub Trophies
-
-\<div align="center">
+🏆 GitHub Trophies
+<div align="center">
 
 
+</div>
 
-\</div>
+📈 Contribution Graph
+<div align="center">
 
----
 
-## 📈 Contribution Graph
+</div>
 
-\<div align="center">
+✨ Motto
+Code. Learn. Build. Improve. 🚀
+
+Turning ideas into practical AI-powered solutions.
 
 
 
-\</div>
 
----
 
-## ✨ Motto
 
-> **Code. Learn. Build. Improve. 🚀**
 
-> Turning ideas into practical AI-powered solutions.
+Show less
